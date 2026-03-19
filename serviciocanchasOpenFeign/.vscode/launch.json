@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ServiciocanchasApplication<serviciocanchas>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.clubdeportivo.serviciocanchas.ServiciocanchasApplication",
+            "projectName": "serviciocanchas",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
